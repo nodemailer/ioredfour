@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.3](https://github.com/nodemailer/ioredfour/compare/v2.2.2...v2.2.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* update dependencies ([6c2bcf6](https://github.com/nodemailer/ioredfour/commit/6c2bcf6ef3d4602459b7a66334e9482367c74cdc))
+
 ## [2.2.2](https://github.com/nodemailer/ioredfour/compare/v2.2.1...v2.2.2) (2026-12-02)
 
 
