@@ -14,8 +14,8 @@ the supported way to receive security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.x     | :white_check_mark: |
-| < 1.0   | :x:                |
+| 2.x     | :white_check_mark: |
+| < 2.0   | :x:                |
 
 If you are on an older major, please upgrade. See the release notes at
 <https://github.com/nodemailer/ioredfour/releases> before updating.
